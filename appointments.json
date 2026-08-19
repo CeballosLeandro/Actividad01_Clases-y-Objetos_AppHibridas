@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "turno": "Resonancia",
+    "fecha": "14-12-12"
+  },
+  {
+    "id": 2,
+    "turno": "Cardiometría",
+    "fecha": "11-1-97"
+  },
+  {
+    "id": 3,
+    "turno": "Rinoplastia",
+    "fecha": "6-6-67"
+  }
+]
